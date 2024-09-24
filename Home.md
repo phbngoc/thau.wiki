@@ -1,1 +1,1 @@
-Welcome to the thau wiki!
+Welcome to the thau wiki! https://google.com
